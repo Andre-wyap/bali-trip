@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Voyager - Welcome Back</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface": "#f7f5ff",
+                        "error-container": "#fb5151",
+                        "on-secondary-fixed": "#004748",
+                        "on-tertiary-fixed-variant": "#6b1f00",
+                        "error": "#b31b25",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#570008",
+                        "on-error": "#ffefee",
+                        "inverse-primary": "#4b8eff",
+                        "outline": "#6c759e",
+                        "on-primary-fixed-variant": "#002a61",
+                        "secondary-dim": "#00595b",
+                        "surface-bright": "#f7f5ff",
+                        "on-primary": "#f0f2ff",
+                        "tertiary-fixed": "#ff946e",
+                        "surface-dim": "#cad2ff",
+                        "tertiary-container": "#ff946e",
+                        "surface-variant": "#d5dbff",
+                        "secondary-container": "#5af8fb",
+                        "tertiary-dim": "#902e02",
+                        "tertiary-fixed-dim": "#fe7e4f",
+                        "inverse-surface": "#020a2f",
+                        "on-secondary-container": "#005b5d",
+                        "on-secondary-fixed-variant": "#006668",
+                        "surface-tint": "#0058bb",
+                        "secondary-fixed-dim": "#46eaed",
+                        "on-surface": "#232c51",
+                        "on-background": "#232c51",
+                        "on-tertiary-fixed": "#320a00",
+                        "primary-container": "#6c9fff",
+                        "primary": "#0058bb",
+                        "surface-container-high": "#dde1ff",
+                        "primary-fixed-dim": "#5191ff",
+                        "inverse-on-surface": "#929bc6",
+                        "outline-variant": "#a2abd7",
+                        "surface-container": "#e4e7ff",
+                        "surface-container-highest": "#d5dbff",
+                        "tertiary": "#a03a0f",
+                        "on-secondary": "#befeff",
+                        "on-tertiary-container": "#5c1a00",
+                        "on-primary-fixed": "#000000",
+                        "on-tertiary": "#ffefeb",
+                        "primary-dim": "#004ca4",
+                        "background": "#f7f5ff",
+                        "surface-container-low": "#efefff",
+                        "secondary-fixed": "#5af8fb",
+                        "primary-fixed": "#6c9fff",
+                        "on-surface-variant": "#515981",
+                        "on-primary-container": "#00214f",
+                        "error-dim": "#9f0519",
+                        "secondary": "#006668"
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Be Vietnam Pro"],
+                        "label": ["Be Vietnam Pro"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "3xl": "1.5rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-gradient {
+            background: linear-gradient(135deg, #0058bb 0%, #004ca4 100%);
+        }
+        .glass-panel {
+            background: rgba(247, 245, 255, 0.7);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-container selection:text-on-primary-container overflow-hidden">
+<!-- Top Bar Component (Static/Uninteractive for Login) -->
+<header class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md shadow-sm flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-2">
+<span class="text-xl font-bold tracking-tight text-blue-800">Voyager</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-blue-50 transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant">language</span>
+</button>
+</div>
+</header>
+<main class="relative min-h-screen flex flex-col items-center justify-center px-6 pt-20 pb-10 overflow-y-auto">
+<!-- Background Imagery (Asymmetric Abstract Decor) -->
+<div class="fixed top-[-10%] right-[-5%] w-[40vw] h-[40vw] bg-secondary-container/20 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="fixed bottom-[-10%] left-[-5%] w-[35vw] h-[35vw] bg-primary-container/20 rounded-full blur-[100px] pointer-events-none"></div>
+<section class="max-w-4xl w-full text-center mb-12">
+<h1 class="font-headline text-5xl md:text-6xl font-extrabold text-on-surface mb-4 tracking-tight">Ready for <span class="text-primary italic">Bali?</span></h1>
+<p class="font-body text-body-lg text-on-surface-variant max-w-lg mx-auto">
+                Select your profile to continue exploring your curated itineraries and travel logs.
+            </p>
+</section>
+<!-- User Selection Grid -->
+<div class="grid grid-cols-2 md:grid-cols-5 gap-8 w-full max-w-5xl px-4">
+<!-- User 1 -->
+<button class="flex flex-col items-center gap-4 group transition-transform active:scale-95" onclick="document.getElementById('pin-overlay').classList.remove('hidden')">
+<div class="relative w-28 h-28 md:w-32 md:h-32 rounded-3xl overflow-hidden shadow-[0_4px_24px_rgba(35,44,81,0.06)] group-hover:shadow-[0_8px_32px_rgba(0,88,187,0.15)] transition-all border-4 border-transparent group-hover:border-primary-container/30">
+<img alt="Profile photo of Alex" class="w-full h-full object-cover" data-alt="Portrait of a smiling young man in travel gear" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDy-LHiWlYTxUXmDfmQLleXHP9mhAyxOiI2S4JpRhnoru6ZvdttfsocmG3PoeXKKozhgFMxCDJDD5b3kAU1n_7Gn6edC_zODkEfYCYv-zx4RdtSv_r0Lg9QDSi1uBEoTGCjmkbz896Hp1jyGnRiTqRBhjxRSxIZtEtGO0aPg0nuYbEsN83CwNx3xhjILaIYEeIg9E85wdgrE3f2qZlbupIKkNZ9WkVRgjtCWQHvWi0wcOLps5QI6qksC5g0b7hbOLag77qkNiwyhA"/>
+</div>
+<span class="font-headline font-bold text-on-surface group-hover:text-primary transition-colors">Alex Rivera</span>
+</button>
+<!-- User 2 -->
+<button class="flex flex-col items-center gap-4 group transition-transform active:scale-95 md:mt-8" onclick="document.getElementById('pin-overlay').classList.remove('hidden')">
+<div class="relative w-28 h-28 md:w-32 md:h-32 rounded-3xl overflow-hidden shadow-[0_4px_24px_rgba(35,44,81,0.06)] group-hover:shadow-[0_8px_32px_rgba(0,88,187,0.15)] transition-all border-4 border-transparent group-hover:border-primary-container/30">
+<img alt="Profile photo of Elena" class="w-full h-full object-cover" data-alt="Portrait of a professional woman with a soft smile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5cZqU4bdSU44mrkCSDc92GYOLO6qclqEzZkfGg4tBHrT9rPT6YFNRX3NFv_M9e97htSmAPyRRCPn_Zvr_FdeaSrlibCizIdpapt-Daof56m0tCyb4m5mEtuu813YYQ-Y_o73oAbTjM0XEKnJgrFT3xX36IicLWr-Y9iEpws147NXN4OLkaeyS9AgVEMtFS_8-aBA1CHtBilNpRh0StlXDQjlHpfS9D1POd5n9d8V2VUmbFc9ppv78kz0DzOfB5V-8nVEoB9VSjg"/>
+</div>
+<span class="font-headline font-bold text-on-surface group-hover:text-primary transition-colors">Elena Chen</span>
+</button>
+<!-- User 3 -->
+<button class="flex flex-col items-center gap-4 group transition-transform active:scale-95" onclick="document.getElementById('pin-overlay').classList.remove('hidden')">
+<div class="relative w-28 h-28 md:w-32 md:h-32 rounded-3xl overflow-hidden shadow-[0_4px_24px_rgba(35,44,81,0.06)] group-hover:shadow-[0_8px_32px_rgba(0,88,187,0.15)] transition-all border-4 border-transparent group-hover:border-primary-container/30">
+<img alt="Profile photo of Marcus" class="w-full h-full object-cover" data-alt="Portrait of a man wearing stylish sunglasses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWeEKZYsoCfYRPg31YcnH7ylQhnCBuv0XJUIM-ZazogUtsF2MLQuJAfFvgqxW2WHFVbRxQP0xTxq_2ISbhGrgHGxm4lrr34kLTNlueuOEKxxAhzEXqL_1LHQtpAk0sxuN9YOpdsNrDTYO4-vNjK6IPLopKcwmnwKD8MUQWD5BC8BOSX6Sl52-7W5CnFLOAsmsqeZEgq_5_nqAJOVjOWTWc7MzlMnAnz37dvzuVViyWFmZHujiVofZ1LmUpy4-t84XlbOcsegdS-g"/>
+</div>
+<span class="font-headline font-bold text-on-surface group-hover:text-primary transition-colors">Marcus Vogt</span>
+</button>
+<!-- User 4 -->
+<button class="flex flex-col items-center gap-4 group transition-transform active:scale-95 md:mt-12" onclick="document.getElementById('pin-overlay').classList.remove('hidden')">
+<div class="relative w-28 h-28 md:w-32 md:h-32 rounded-3xl overflow-hidden shadow-[0_4px_24px_rgba(35,44,81,0.06)] group-hover:shadow-[0_8px_32_rgba(0,88,187,0.15)] transition-all border-4 border-transparent group-hover:border-primary-container/30">
+<img alt="Profile photo of Sarah" class="w-full h-full object-cover" data-alt="Portrait of a cheerful woman with outdoor background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD03LRueNtcOQBQXSYnOpJ8-2M6_LBpb4zQNFIMzlvw5d4doOcZwaThZ__71PlxI5Xinebj5_aetPo66ehvh9M_9cg_2TePDA_Y1MDgOY0xz4X6HoSTR6YV4kqBXXL9_ChMpppNgL580zdW--LOuND7YR62j9OJRbHkC-LlbhzxIlMrX7hk2uubKviuTXHTArb6mduPJPNWzifdcC_7BCBjNix4tqBtMx5V06vv1Zn_z-0kyPu4pM_a2uqtwAu36RdUFl4VOct06Q"/>
+</div>
+<span class="font-headline font-bold text-on-surface group-hover:text-primary transition-colors">Sarah Blake</span>
+</button>
+<!-- User 5 -->
+<button class="flex flex-col items-center gap-4 group transition-transform active:scale-95" onclick="document.getElementById('pin-overlay').classList.remove('hidden')">
+<div class="relative w-28 h-28 md:w-32 md:h-32 rounded-3xl overflow-hidden shadow-[0_4px_24px_rgba(35,44,81,0.06)] group-hover:shadow-[0_8px_32px_rgba(0,88,187,0.15)] transition-all border-4 border-transparent group-hover:border-primary-container/30">
+<img alt="Profile photo of Julian" class="w-full h-full object-cover" data-alt="Portrait of a young man smiling warmly" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsLn4cIPpw6kpzl1kZBGUijj56gI9dWW4SWDu_VHbMa-7YaCIpvG90iEWnMjufEvt3Vt25sT-bMMfjHY-vfMIXmDYu66fpKk0CxURuRaar1Ak8nzj46xivu4_L0wXlhIQVcvTHxA8bPfPbXRjf-7E9-0A29YEjpN1HYngylPtXq_cZXMErHxb2KFokeORbpA8a-MBMyUv25wbNp8FmxjImO4wyIjMQsra__1pD0HI_6DCeIK1nKo3s1jrNQltgFGH3pmZuhFQhig"/>
+</div>
+<span class="font-headline font-bold text-on-surface group-hover:text-primary transition-colors">Julian Fox</span>
+</button>
+</div>
+<!-- Add Profile / Guest Action -->
+</main>
+<!-- PIN ENTRY OVERLAY (Hidden by Default) -->
+<div class="hidden fixed inset-0 z-[100] flex items-center justify-center glass-panel" id="pin-overlay">
+<div class="bg-surface-container-lowest p-10 rounded-3xl shadow-2xl max-w-sm w-full mx-4 flex flex-col items-center relative overflow-hidden">
+<!-- Close Button -->
+<button class="absolute top-4 right-4 text-on-surface-variant hover:text-on-surface transition-colors p-2" onclick="document.getElementById('pin-overlay').classList.add('hidden')">
+<span class="material-symbols-outlined">close</span>
+</button>
+<div class="w-16 h-16 rounded-2xl editorial-gradient flex items-center justify-center text-white mb-6">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">lock</span>
+</div>
+<h2 class="font-headline text-2xl font-bold text-on-surface mb-2">Welcome Back</h2>
+<p class="font-body text-on-surface-variant text-center mb-8">Enter your 4-digit PIN to access your travel dashboard.</p>
+<!-- PIN Input Fields -->
+<div class="flex gap-4 mb-10">
+<input class="w-14 h-16 text-center text-2xl font-bold bg-surface-container-highest border-none rounded-xl focus:ring-2 focus:ring-primary/20 transition-all outline-none" maxlength="1" type="password"/>
+<input class="w-14 h-16 text-center text-2xl font-bold bg-surface-container-highest border-none rounded-xl focus:ring-2 focus:ring-primary/20 transition-all outline-none" maxlength="1" type="password"/>
+<input class="w-14 h-16 text-center text-2xl font-bold bg-surface-container-highest border-none rounded-xl focus:ring-2 focus:ring-primary/20 transition-all outline-none" maxlength="1" type="password"/>
+<input class="w-14 h-16 text-center text-2xl font-bold bg-surface-container-highest border-none rounded-xl focus:ring-2 focus:ring-primary/20 transition-all outline-none" maxlength="1" type="password"/>
+</div>
+<!-- Number Pad Grid (Visual only) -->
+<div class="grid grid-cols-3 gap-4 w-full mb-8">
+<button class="aspect-square flex items-center justify-center text-lg font-bold rounded-2xl hover:bg-surface-container transition-colors">1</button>
+<button class="aspect-square flex items-center justify-center text-lg font-bold rounded-2xl hover:bg-surface-container transition-colors">2</button>
+<button class="aspect-square flex items-center justify-center text-lg font-bold rounded-2xl hover:bg-surface-container transition-colors">3</button>
+<button class="aspect-square flex items-center justify-center text-lg font-bold rounded-2xl hover:bg-surface-container transition-colors">4</button>
+<button class="aspect-square flex items-center justify-center text-lg font-bold rounded-2xl hover:bg-surface-container transition-colors">5</button>
+<button class="aspect-square flex items-center justify-center text-lg font-bold rounded-2xl hover:bg-surface-container transition-colors">6</button>
+<button class="aspect-square flex items-center justify-center text-lg font-bold rounded-2xl hover:bg-surface-container transition-colors">7</button>
+<button class="aspect-square flex items-center justify-center text-lg font-bold rounded-2xl hover:bg-surface-container transition-colors">8</button>
+<button class="aspect-square flex items-center justify-center text-lg font-bold rounded-2xl hover:bg-surface-container transition-colors">9</button>
+<div class="w-full"></div>
+<button class="aspect-square flex items-center justify-center text-lg font-bold rounded-2xl hover:bg-surface-container transition-colors">0</button>
+<button class="aspect-square flex items-center justify-center text-lg font-bold rounded-2xl text-on-surface-variant hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">backspace</span>
+</button>
+</div>
+<button class="w-full editorial-gradient text-white font-bold py-4 rounded-2xl shadow-lg active:scale-95 transition-transform">
+                Confirm &amp; Unlock
+            </button>
+<p class="mt-6 text-sm text-primary font-medium cursor-pointer hover:underline">Forgot your PIN?</p>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface": "#f7f5ff",
+            "error-container": "#fb5151",
+            "on-secondary-fixed": "#004748",
+            "on-tertiary-fixed-variant": "#6b1f00",
+            "error": "#b31b25",
+            "surface-container-lowest": "#ffffff",
+            "on-error-container": "#570008",
+            "on-error": "#ffefee",
+            "inverse-primary": "#4b8eff",
+            "outline": "#6c759e",
+            "on-primary-fixed-variant": "#002a61",
+            "secondary-dim": "#00595b",
+            "surface-bright": "#f7f5ff",
+            "on-primary": "#f0f2ff",
+            "tertiary-fixed": "#ff946e",
+            "surface-dim": "#cad2ff",
+            "tertiary-container": "#ff946e",
+            "surface-variant": "#d5dbff",
+            "secondary-container": "#5af8fb",
+            "tertiary-dim": "#902e02",
+            "tertiary-fixed-dim": "#fe7e4f",
+            "inverse-surface": "#020a2f",
+            "on-secondary-container": "#005b5d",
+            "on-secondary-fixed-variant": "#006668",
+            "surface-tint": "#0058bb",
+            "secondary-fixed-dim": "#46eaed",
+            "on-surface": "#232c51",
+            "on-background": "#232c51",
+            "on-tertiary-fixed": "#320a00",
+            "primary-container": "#6c9fff",
+            "primary": "#0058bb",
+            "surface-container-high": "#dde1ff",
+            "primary-fixed-dim": "#5191ff",
+            "inverse-on-surface": "#929bc6",
+            "outline-variant": "#a2abd7",
+            "surface-container": "#e4e7ff",
+            "surface-container-highest": "#d5dbff",
+            "tertiary": "#a03a0f",
+            "on-secondary": "#befeff",
+            "on-tertiary-container": "#5c1a00",
+            "on-primary-fixed": "#000000",
+            "on-tertiary": "#ffefeb",
+            "primary-dim": "#004ca4",
+            "background": "#f7f5ff",
+            "surface-container-low": "#efefff",
+            "secondary-fixed": "#5af8fb",
+            "primary-fixed": "#6c9fff",
+            "on-surface-variant": "#515981",
+            "on-primary-container": "#00214f",
+            "error-dim": "#9f0519",
+            "secondary": "#006668"
+          },
+          fontFamily: {
+            "headline": ["Plus Jakarta Sans"],
+            "body": ["Be Vietnam Pro"],
+            "label": ["Be Vietnam Pro"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .font-plus-jakarta { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .font-be-vietnam { font-family: 'Be Vietnam Pro', sans-serif; }
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-variant overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="User profile avatar smiling in warm light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVsDo8nqptPZRlmuBzEEENFKGQqwgMv30X8LTYCkH7aJpwavIPknvVXHez43gvWyxQC491zfxrof60hVF51MMbBwFH0OG7n1OiM-_o3Aj57Ni0Paq7OFGXhyE0GwVOkavCZ7_sUF1YrJvb52iJ--1S1ysiiq6P1isnVrtTcdiY4Tu2VxT4o_F9lh7EFjn0R43BBFWRmBm0C8O0LQRsbXPmSuoFM1zqZyalGfBAIbF_UwIKWSYTBkoJRAbD3sm-je_a0r6wLQnMvQ"/>
+</div>
+<span class="text-xl font-bold tracking-tight text-primary">Voyager</span>
+</div>
+<button class="material-symbols-outlined text-on-surface-variant hover:bg-primary-container/20 p-2 rounded-full transition-colors">explore</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-5xl mx-auto">
+<!-- Summary Dashboard (Bento Style) -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+<!-- Main Total Card -->
+<div class="md:col-span-2 bg-gradient-to-br from-primary to-primary-dim p-8 rounded-[2rem] text-on-primary shadow-lg flex flex-col justify-between overflow-hidden relative group">
+<div class="relative z-10">
+<p class="font-label text-sm opacity-80 mb-1">Total Trip Spending</p>
+<h1 class="font-headline text-5xl font-extrabold tracking-tight">$3,482.50</h1>
+</div>
+<div class="mt-8 grid grid-cols-2 gap-4 relative z-10">
+<div class="bg-white/20 backdrop-blur-md px-4 py-3 rounded-2xl">
+<p class="text-[10px] font-bold uppercase tracking-widest opacity-70">Daily Avg</p>
+<p class="text-lg font-bold">$248</p>
+</div>
+<div class="bg-white/20 backdrop-blur-md px-4 py-3 rounded-2xl">
+<p class="text-[10px] font-bold uppercase tracking-widest opacity-70">Budget Left</p>
+<p class="text-lg font-bold">$1,517</p>
+</div>
+</div>
+<!-- Abstract Texture -->
+<div class="absolute -right-10 -bottom-10 w-48 h-48 bg-secondary-container opacity-20 rounded-full blur-3xl group-hover:scale-125 transition-transform duration-700"></div>
+</div>
+<!-- Settlement Summary Cards -->
+<div class="flex flex-col gap-4">
+<div class="bg-primary-container text-on-primary-container p-6 rounded-[2rem] shadow-sm flex flex-col justify-center">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary">call_made</span>
+<p class="text-xs font-bold uppercase tracking-widest opacity-70">I Owe</p>
+</div>
+<p class="text-2xl font-extrabold font-headline">$145.00</p>
+</div>
+<div class="bg-secondary-container text-on-secondary-container p-6 rounded-[2rem] shadow-sm flex flex-col justify-center">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-secondary">call_received</span>
+<p class="text-xs font-bold uppercase tracking-widest opacity-70">Others Owe</p>
+</div>
+<p class="text-2xl font-extrabold font-headline">$210.50</p>
+</div>
+</div>
+</section>
+<!-- Currency Conversion Tool -->
+<section class="mb-10">
+<div class="bg-surface-container-low p-6 rounded-[2.5rem] border border-outline-variant/30">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-headline text-lg font-bold">Currency Converter</h3>
+<span class="material-symbols-outlined text-outline">sync_alt</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="relative">
+<label class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant absolute top-3 left-4">From IDR</label>
+<input class="w-full pt-8 pb-3 px-4 rounded-2xl border-none bg-white font-bold text-on-surface focus:ring-2 focus:ring-primary shadow-sm" type="number" value="150000"/>
+</div>
+<div class="relative">
+<label class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant absolute top-3 left-4">To USD</label>
+<div class="w-full pt-8 pb-3 px-4 rounded-2xl bg-primary/5 font-extrabold text-primary flex items-center shadow-sm">
+              $9.56
+            </div>
+</div>
+</div>
+<p class="text-[10px] text-on-surface-variant/60 mt-4 text-center">Rate: 1 USD = 15,685 IDR • Updated 1h ago</p>
+</div>
+</section>
+<!-- Category Quick Breakdown -->
+<section class="mb-10">
+<div class="bg-surface-container-lowest p-6 rounded-[2rem] shadow-sm flex flex-col gap-4">
+<h3 class="font-headline text-lg font-bold px-2">Top Categories</h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+<div class="flex items-center justify-between group">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-orange-100 flex items-center justify-center text-orange-600">
+<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+</div>
+<div>
+<p class="font-bold text-sm">Food</p>
+<div class="w-24 h-1.5 bg-surface-container rounded-full mt-1">
+<div class="w-[65%] h-full bg-orange-500 rounded-full"></div>
+</div>
+</div>
+</div>
+<span class="font-bold text-on-surface-variant">$1,240</span>
+</div>
+<div class="flex items-center justify-between group">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-blue-100 flex items-center justify-center text-blue-600">
+<span class="material-symbols-outlined" data-icon="commute">commute</span>
+</div>
+<div>
+<p class="font-bold text-sm">Transport</p>
+<div class="w-24 h-1.5 bg-surface-container rounded-full mt-1">
+<div class="w-[40%] h-full bg-blue-500 rounded-full"></div>
+</div>
+</div>
+</div>
+<span class="font-bold text-on-surface-variant">$860</span>
+</div>
+<div class="flex items-center justify-between group">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-purple-100 flex items-center justify-center text-purple-600">
+<span class="material-symbols-outlined" data-icon="bed">bed</span>
+</div>
+<div>
+<p class="font-bold text-sm">Stay</p>
+<div class="w-24 h-1.5 bg-surface-container rounded-full mt-1">
+<div class="w-[85%] h-full bg-purple-500 rounded-full"></div>
+</div>
+</div>
+</div>
+<span class="font-bold text-on-surface-variant">$1,100</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Transaction Header -->
+<div class="flex items-center justify-between mb-6">
+<h2 class="font-headline text-2xl font-extrabold text-on-surface">Recent Expenses</h2>
+<div class="flex gap-2">
+<button class="bg-surface-container-high px-4 py-2 rounded-full text-sm font-bold text-on-surface-variant hover:bg-surface-variant transition-colors">This Week</button>
+<button class="material-symbols-outlined text-on-surface-variant bg-surface-container px-3 py-2 rounded-full">filter_list</button>
+</div>
+</div>
+<!-- Expense List -->
+<div class="space-y-4">
+<!-- Day Divider -->
+<div class="flex items-center gap-4 py-4">
+<span class="font-headline font-bold text-xs uppercase tracking-[0.2em] text-outline">Today, Oct 24</span>
+<div class="h-[1px] flex-grow bg-outline-variant/30"></div>
+</div>
+<!-- Expense Row -->
+<div class="bg-surface-container-lowest hover:bg-white p-4 rounded-2xl flex items-center justify-between shadow-sm transition-all hover:scale-[1.01] hover:shadow-md cursor-pointer border border-transparent active:scale-[0.98]">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-2xl bg-secondary-container/20 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="local_cafe">local_cafe</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Blue Bottle Coffee</p>
+<p class="text-xs text-on-surface-variant font-medium">10:24 AM • Breakfast</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-headline font-extrabold text-lg">-$12.50</p>
+<p class="text-[10px] font-bold text-primary px-2 py-0.5 bg-primary-container/20 rounded-full inline-block">Personal</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest hover:bg-white p-4 rounded-2xl flex items-center justify-between shadow-sm transition-all hover:scale-[1.01] hover:shadow-md cursor-pointer border border-transparent active:scale-[0.98]">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-2xl bg-tertiary-container/20 text-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="directions_car">directions_car</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Uber to Museum</p>
+<p class="text-xs text-on-surface-variant font-medium">09:15 AM • Transport</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-headline font-extrabold text-lg">-$24.80</p>
+<p class="text-[10px] font-bold text-primary px-2 py-0.5 bg-primary-container/20 rounded-full inline-block">Business</p>
+</div>
+</div>
+<!-- Day Divider -->
+<div class="flex items-center gap-4 py-4 pt-8">
+<span class="font-headline font-bold text-xs uppercase tracking-[0.2em] text-outline">Yesterday, Oct 23</span>
+<div class="h-[1px] flex-grow bg-outline-variant/30"></div>
+</div>
+<div class="bg-surface-container-lowest hover:bg-white p-4 rounded-2xl flex items-center justify-between shadow-sm transition-all hover:scale-[1.01] hover:shadow-md cursor-pointer border border-transparent active:scale-[0.98]">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-2xl bg-on-secondary-container/10 text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="dinner_dining">dinner_dining</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">The Alchemist Table</p>
+<p class="text-xs text-on-surface-variant font-medium">08:45 PM • Dinner</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-headline font-extrabold text-lg">-$185.00</p>
+<p class="text-[10px] font-bold text-primary px-2 py-0.5 bg-primary-container/20 rounded-full inline-block">Personal</p>
+</div>
+</div>
+</div>
+<div class="h-24"></div>
+</main>
+<!-- FAB -->
+<button class="fixed bottom-28 right-6 bg-primary text-on-primary p-4 rounded-2xl shadow-2xl flex items-center gap-2 group hover:scale-110 active:scale-90 transition-all z-50">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+<span class="font-bold pr-2">Add Expense</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 backdrop-blur-xl z-50 rounded-t-3xl shadow-[0_-4px_24px_rgba(35,44,81,0.06)] font-label text-label-sm">
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-blue-600 px-5 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+<span class="mt-1 font-medium">Itinerary</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-blue-600 px-5 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="mt-1 font-medium">Wishlist</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-blue-100 text-blue-800 rounded-2xl px-5 py-2 scale-105 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="mt-1 font-medium">Expenses</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-blue-600 px-5 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="flight">flight</span>
+<span class="mt-1 font-medium">Flights</span>
+</a>
+</nav>
+</body></html>

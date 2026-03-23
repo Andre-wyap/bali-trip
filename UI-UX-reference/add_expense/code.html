@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>New Expense - Azure Wander</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0058bb",
+              "on-surface-variant": "#515981",
+              "secondary-fixed": "#5af8fb",
+              "secondary-container": "#5af8fb",
+              "secondary": "#006668",
+              "on-tertiary": "#ffefeb",
+              "on-secondary-container": "#005b5d",
+              "primary-container": "#6c9fff",
+              "on-error-container": "#570008",
+              "inverse-primary": "#4b8eff",
+              "error-container": "#fb5151",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-container": "#5c1a00",
+              "background": "#f7f5ff",
+              "surface-container": "#e4e7ff",
+              "surface": "#f7f5ff",
+              "primary-fixed": "#6c9fff",
+              "tertiary-dim": "#902e02",
+              "error": "#b31b25",
+              "on-primary": "#f0f2ff",
+              "surface-container-high": "#dde1ff",
+              "on-surface": "#232c51",
+              "surface-container-highest": "#d5dbff",
+              "tertiary-container": "#ff946e",
+              "on-secondary": "#befeff",
+              "surface-container-low": "#efefff",
+              "primary-fixed-dim": "#5191ff",
+              "on-primary-fixed-variant": "#002a61",
+              "inverse-surface": "#020a2f",
+              "surface-bright": "#f7f5ff",
+              "surface-tint": "#0058bb",
+              "secondary-fixed-dim": "#46eaed",
+              "tertiary": "#a03a0f",
+              "on-background": "#232c51",
+              "surface-variant": "#d5dbff",
+              "error-dim": "#9f0519",
+              "on-error": "#ffefee",
+              "on-secondary-fixed": "#004748",
+              "secondary-dim": "#00595b",
+              "tertiary-fixed-dim": "#fe7e4f",
+              "outline-variant": "#a2abd7",
+              "on-tertiary-fixed-variant": "#6b1f00",
+              "surface-dim": "#cad2ff",
+              "outline": "#6c759e",
+              "on-tertiary-fixed": "#320a00",
+              "inverse-on-surface": "#929bc6",
+              "tertiary-fixed": "#ff946e",
+              "primary-dim": "#004ca4",
+              "on-primary-fixed": "#000000",
+              "on-primary-container": "#00214f",
+              "on-secondary-fixed-variant": "#006668"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Be Vietnam Pro"],
+              "label": ["Be Vietnam Pro"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface min-h-screen pb-32">
+<!-- Top Navigation (Shell Invisible for Transactional Page) -->
+<header class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl px-6 h-16 flex items-center justify-between shadow-[0_4px_24px_rgba(35,44,81,0.06)]">
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-container-low text-primary transition-transform active:scale-90">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline text-display-lg font-bold tracking-tight text-on-surface">New Expense</h1>
+</div>
+<button class="text-primary font-semibold hover:bg-primary/5 px-3 py-1.5 rounded-lg transition-colors">Drafts</button>
+</header>
+<main class="mt-24 px-6 max-w-2xl mx-auto space-y-10">
+<!-- Amount Input Section -->
+<section class="space-y-4">
+<label class="font-label text-sm font-medium text-on-surface-variant ml-1">Total Amount</label>
+<div class="relative group">
+<div class="absolute inset-y-0 left-6 flex items-center pointer-events-none">
+<span class="font-headline font-bold text-2xl text-primary">IDR</span>
+</div>
+<input class="w-full bg-surface-container-highest border-none rounded-xl py-8 pl-24 pr-6 text-4xl font-headline font-extrabold text-on-surface focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all placeholder:text-outline" placeholder="150.000" type="text"/>
+</div>
+<p class="text-xs text-on-surface-variant flex items-center gap-1.5 ml-1">
+<span class="material-symbols-outlined text-sm">info</span>
+                Approx. $10.00 USD
+            </p>
+</section>
+<!-- Category Selection -->
+<section class="space-y-4">
+<label class="font-label text-sm font-medium text-on-surface-variant ml-1">Category</label>
+<div class="flex gap-3 overflow-x-auto no-scrollbar pb-2">
+<!-- Food Chip (Active) -->
+<button class="flex items-center gap-2 px-5 py-3 bg-secondary text-on-tertiary rounded-full shadow-lg shadow-secondary/20 transition-all scale-95 active:scale-90 shrink-0">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+<span class="font-label font-semibold text-sm">Food</span>
+</button>
+<!-- Transport Chip -->
+<button class="flex items-center gap-2 px-5 py-3 bg-surface-container-highest text-on-surface-variant rounded-full hover:bg-surface-container-high transition-colors shrink-0">
+<span class="material-symbols-outlined">commute</span>
+<span class="font-label font-medium text-sm">Transport</span>
+</button>
+<!-- Stay Chip -->
+<button class="flex items-center gap-2 px-5 py-3 bg-surface-container-highest text-on-surface-variant rounded-full hover:bg-surface-container-high transition-colors shrink-0">
+<span class="material-symbols-outlined">hotel</span>
+<span class="font-label font-medium text-sm">Stay</span>
+</button>
+<!-- Shopping Chip -->
+<button class="flex items-center gap-2 px-5 py-3 bg-surface-container-highest text-on-surface-variant rounded-full hover:bg-surface-container-high transition-colors shrink-0">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="font-label font-medium text-sm">Shopping</span>
+</button>
+</div>
+</section>
+<!-- Split Feature Section -->
+<section class="bg-surface-container-low rounded-3xl p-6 space-y-6">
+<div class="flex items-center justify-between">
+<h3 class="font-headline font-bold text-lg text-on-surface">Split with...</h3>
+<div class="flex p-1 bg-surface-container-high rounded-xl">
+<button class="px-3 py-1.5 text-xs font-semibold bg-surface-container-lowest text-primary rounded-lg shadow-sm">Split Equally</button>
+<button class="px-3 py-1.5 text-xs font-semibold text-on-surface-variant hover:text-on-surface transition-colors">Certain Users</button>
+</div>
+</div>
+<div class="space-y-3">
+<!-- User Alex -->
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-2xl group cursor-pointer hover:bg-surface-bright transition-all border-none">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl overflow-hidden bg-primary-container/20 ring-2 ring-primary-container/10">
+<img class="w-full h-full object-cover" data-alt="Portrait of Alex for expense split" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOS-VnzZlSGimeLTYHkJbwkfWXLjaeuV8fgJjgEArl7V8WygGGOqpS1nAocMGa5Y-qWQbTa11VAbUeSiu77NL0H6f2kWjdnTzbXyD5djR7liOWUq3SVzNgT8iQNtH5hk283qzAWux7km_I6ZCzBtRn25ZeWZ-xsMc_KbClpCXLwrk6g5YgkYZdeNWI0YTvLCAC3oNtuIDZz7lpu6x36UYFuTWXz9P08mPMTjI1qX3GRs4DjzEsfPjBHXaVVizDd1LPdmbSjwKdIA"/>
+</div>
+<div>
+<p class="font-headline font-semibold text-on-surface">Alex</p>
+<p class="font-label text-xs text-on-surface-variant italic">IDR 37.500 share</p>
+</div>
+</div>
+<div class="w-6 h-6 rounded-lg bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+</div>
+<!-- User Elena -->
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-2xl group cursor-pointer hover:bg-surface-bright transition-all border-none">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl overflow-hidden bg-primary-container/20 ring-2 ring-primary-container/10">
+<img class="w-full h-full object-cover" data-alt="Portrait of Elena for expense split" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-4gp8xCIiYjA8y1fXdDuU-el9CUWrbzQ-kJTPDHzYJbHYu83xsyKm8SzEJ_clHEVvUIYOmF_7SMlChQf7VjM8Zypf74_wQ0RbnGoPtDbfexC8vSORMGw_v0TTjkJOO2ZjDT37sYi8GaARoBB-FI8kYLtlD7LgSDoP2qFuV_V8R-YpyNUWx4ERuc_paJLEf22u1HCgW-nF39fOcaOpSrMa3bOWNmXN8AWcHpddnxL5Ny-4xnEy12obBo46vr5PoV8UI17wRLSoiA"/>
+</div>
+<div>
+<p class="font-headline font-semibold text-on-surface">Elena</p>
+<p class="font-label text-xs text-on-surface-variant italic">IDR 37.500 share</p>
+</div>
+</div>
+<div class="w-6 h-6 rounded-lg bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+</div>
+<!-- User Marcus -->
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-2xl group cursor-pointer hover:bg-surface-bright transition-all border-none">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl overflow-hidden bg-primary-container/20 ring-2 ring-primary-container/10">
+<img class="w-full h-full object-cover" data-alt="Portrait of Marcus for expense split" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcIhJcRfmx1SX8BcBlo6yTjadFBaFlPxfJc4HVJuE_J83JuJ5NIigRLf_HndGcLi7BwYyYVhqmLsKDkRJaE7bZB6RbKsKOsyCyyLqxi6c_yDF_XMcmlwtPZIn4ZFnoUGsmpyLgLGn85eVSG6I1TI9TuC70M3Wu4HM8trEeO_htO7gHsefbyqv7xcBqVU6P0BB7jiCTps9KOukjJuw3TBeycj1mkXYRpD4VXC1unKR45yv1zz7Rlw6HZppk9vkpTJTyV5fkA26Xsg"/>
+</div>
+<div>
+<p class="font-headline font-semibold text-on-surface">Marcus</p>
+<p class="font-label text-xs text-on-surface-variant italic">IDR 37.500 share</p>
+</div>
+</div>
+<div class="w-6 h-6 rounded-lg bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+</div>
+<!-- More Users Expand -->
+<button class="w-full flex items-center justify-center gap-2 py-3 font-label text-sm font-semibold text-primary hover:bg-primary/5 rounded-xl transition-colors">
+<span class="material-symbols-outlined text-lg">group_add</span>
+                    Sarah, Julian &amp; 2 more
+                </button>
+</div>
+</section>
+<!-- Additional Note -->
+<section class="space-y-4">
+<label class="font-label text-sm font-medium text-on-surface-variant ml-1">Notes (Optional)</label>
+<div class="bg-surface-container-highest rounded-xl p-4">
+<textarea class="w-full bg-transparent border-none focus:ring-0 p-0 text-on-surface placeholder:text-outline resize-none" placeholder="Dinner at the night market..." rows="2"></textarea>
+</div>
+</section>
+</main>
+<!-- Fixed Action Button (Bottom) -->
+<div class="fixed bottom-0 left-0 w-full p-6 bg-gradient-to-t from-background via-background/90 to-transparent">
+<div class="max-w-2xl mx-auto">
+<button class="w-full bg-gradient-to-br from-[#007AFF] to-primary-dim text-white font-headline font-bold py-5 rounded-2xl shadow-[0_8px_32px_rgba(0,122,255,0.3)] transition-all active:scale-95 flex items-center justify-center gap-3">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+                Add Expense
+            </button>
+<div class="h-4"></div> <!-- Safe area spacing -->
+</div>
+</div>
+</body></html>

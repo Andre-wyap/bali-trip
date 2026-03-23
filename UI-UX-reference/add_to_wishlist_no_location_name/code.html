@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Add to Wishlist - Azure Wander</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0058bb",
+              "on-surface-variant": "#515981",
+              "secondary-fixed": "#5af8fb",
+              "secondary-container": "#5af8fb",
+              "secondary": "#006668",
+              "on-tertiary": "#ffefeb",
+              "on-secondary-container": "#005b5d",
+              "primary-container": "#6c9fff",
+              "on-error-container": "#570008",
+              "inverse-primary": "#4b8eff",
+              "error-container": "#fb5151",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-container": "#5c1a00",
+              "background": "#f7f5ff",
+              "surface-container": "#e4e7ff",
+              "surface": "#f7f5ff",
+              "primary-fixed": "#6c9fff",
+              "tertiary-dim": "#902e02",
+              "error": "#b31b25",
+              "on-primary": "#f0f2ff",
+              "surface-container-high": "#dde1ff",
+              "on-surface": "#232c51",
+              "surface-container-highest": "#d5dbff",
+              "tertiary-container": "#ff946e",
+              "on-secondary": "#befeff",
+              "surface-container-low": "#efefff",
+              "primary-fixed-dim": "#5191ff",
+              "on-primary-fixed-variant": "#002a61",
+              "inverse-surface": "#020a2f",
+              "surface-bright": "#f7f5ff",
+              "surface-tint": "#0058bb",
+              "secondary-fixed-dim": "#46eaed",
+              "tertiary": "#a03a0f",
+              "on-background": "#232c51",
+              "surface-variant": "#d5dbff",
+              "error-dim": "#9f0519",
+              "on-error": "#ffefee",
+              "on-secondary-fixed": "#004748",
+              "secondary-dim": "#00595b",
+              "tertiary-fixed-dim": "#fe7e4f",
+              "outline-variant": "#a2abd7",
+              "on-tertiary-fixed-variant": "#6b1f00",
+              "surface-dim": "#cad2ff",
+              "outline": "#6c759e",
+              "on-tertiary-fixed": "#320a00",
+              "inverse-on-surface": "#929bc6",
+              "tertiary-fixed": "#ff946e",
+              "primary-dim": "#004ca4",
+              "on-primary-fixed": "#000000",
+              "on-primary-container": "#00214f",
+              "on-secondary-fixed-variant": "#006668"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Be Vietnam Pro"],
+              "label": ["Be Vietnam Pro"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .hide-scrollbar::-webkit-scrollbar { display: none; }
+      .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-container/30">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-[0_4px_24px_rgba(35,44,81,0.06)] flex justify-between items-center px-6 h-16">
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-blue-50/50 transition-colors" style="">
+<span class="material-symbols-outlined text-primary" style="">arrow_back</span>
+</button>
+<h1 class="font-headline text-display-lg font-bold tracking-tight text-primary" style="">Add to Wishlist</h1>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container border border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="User profile avatar close up portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGWZSx5PKR0-ToHmQ1TEFjd359uBxeOeLqeEf36YU9BCjBAu41OjhrhQKWkHHlyY4xkS6fLmwWlhxhcN2zX_gbjp66VOdsQjNEltXpv9BEH99x8ztgy4QzozJ4ciCi_9JVz5Y2dp4FQSx_MjSW36jkVW0KLDWWnosIJTQDtDnWQM9uEN7MNWnUFdQ0tN-VNGzB7GSkbnuihEx3HkzJ55LPygRM5xerkkqzkp0MZCIiFZtjC6P7JTaJFpPEdYoQk9Z_RHy8w-TlTA" style=""/>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-2xl mx-auto">
+<!-- Visual Anchor / Hero Card -->
+<div class="relative w-full h-48 rounded-xl overflow-hidden mb-8 shadow-[0_4px_24px_rgba(35,44,81,0.06)]">
+<img class="w-full h-full object-cover" data-alt="Aerial view of a coastal tropical destination" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDITWuD6zlLJqNvBqDZNpm6BU1nG13qg_1zMOiP0g3nWMm4jLEeNZlR8TvV3xhvvHYSVOUOro_V42HxLInMyy3LfBecGBYxtkstr9K667sDbWPVvu651h9aR2ZEKCm7MUMyzQNauH9Fb7yjmDuDKrJbN7uuAPUG9zAhaeJhmprTSTn_P1m6jCwTKZa9_Y8RRNUINhc3bFtSHxbwlIuc-RoT6EibWG2qky2BJIE0XBoWrPMiH-7UeZBpOCrX0KTb5Kft8XzAsnSwoQ" style=""/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 to-transparent flex items-end p-6">
+<div>
+<span class="text-on-primary font-headline font-bold text-xl" style="">Capture a new memory</span>
+<p class="text-on-primary/80 text-sm" style="">Fill in the details for your wishlist.</p>
+</div>
+</div>
+</div>
+<form class="space-y-8">
+<!-- Category Picker -->
+<section>
+<label class="block font-headline font-bold text-on-surface mb-4 px-1" style="">Choose Category</label>
+<div class="flex gap-3 overflow-x-auto hide-scrollbar pb-2">
+<button class="flex-shrink-0 flex flex-col items-center justify-center w-20 h-24 rounded-xl bg-primary text-on-primary shadow-lg scale-105 transition-transform" style="" type="button">
+<span class="material-symbols-outlined mb-2" style='font-variation-settings: "FILL" 1;'>bed</span>
+<span class="text-[11px] font-bold tracking-wide" style="">Stay</span>
+</button>
+<button class="flex-shrink-0 flex flex-col items-center justify-center w-20 h-24 rounded-xl bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-colors" style="" type="button">
+<span class="material-symbols-outlined mb-2" style="">restaurant</span>
+<span class="text-[11px] font-medium tracking-wide" style="">Food</span>
+</button>
+<button class="flex-shrink-0 flex flex-col items-center justify-center w-20 h-24 rounded-xl bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-colors" style="" type="button">
+<span class="material-symbols-outlined mb-2" style="">hiking</span>
+<span class="text-[11px] font-medium tracking-wide" style="">Activities</span>
+</button>
+<button class="flex-shrink-0 flex flex-col items-center justify-center w-20 h-24 rounded-xl bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-colors" style="" type="button">
+<span class="material-symbols-outlined mb-2" style="">spa</span>
+<span class="text-[11px] font-medium tracking-wide" style="">Spa</span>
+</button>
+<button class="flex-shrink-0 flex flex-col items-center justify-center w-20 h-24 rounded-xl bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-colors" style="" type="button">
+<span class="material-symbols-outlined mb-2" style="">more_horiz</span>
+<span class="text-[11px] font-medium tracking-wide" style="">Others</span>
+</button>
+</div>
+</section>
+<!-- Form Fields -->
+<div class="grid grid-cols-1 gap-6">
+<!-- Location Name -->
+<!-- Address/Link -->
+<div class="space-y-2">
+<label class="block font-headline font-bold text-on-surface px-1" for="location-name" style="">Location Name</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-primary" style="">location_on</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-highest border-none rounded-lg focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all placeholder:text-outline" id="location-name" placeholder="e.g., La Favela Bali" type="text"/>
+</div>
+</div><div class="space-y-2">
+<label class="block font-headline font-bold text-on-surface px-1" for="address" style="">Address/Link</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-primary" style="">link</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-highest border-none rounded-lg focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all placeholder:text-outline" id="address" placeholder="Google Maps link or street address" type="text"/>
+</div>
+</div><div class="space-y-2">
+<label class="block font-headline font-bold text-on-surface px-1" for="price" style="">Estimated Price</label>
+</div>
+<!-- Date & Time Row -->
+<!-- Notes -->
+<div class="space-y-2">
+<label class="block font-headline font-bold text-on-surface px-1" for="notes" style="">Notes</label>
+<div class="relative">
+<textarea class="w-full p-4 bg-surface-container-highest border-none rounded-lg focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all placeholder:text-outline resize-none" id="notes" placeholder="Anything special to remember?" rows="4"></textarea>
+</div>
+</div>
+</div><div class="space-y-2">
+<label class="block font-headline font-bold text-on-surface px-1" for="price" style=""><br/></label>
+</div>
+<!-- Action Buttons -->
+<div class="pt-4 flex flex-col gap-4">
+<button class="w-full py-4 bg-gradient-to-br from-primary to-primary-dim text-on-primary font-headline font-bold rounded-xl shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-all" style="" type="submit">Add to Wishlist</button>
+</div>
+</form>
+</main>
+<!-- Navigation Shell Placeholder (Not visible on task-focused screen per mandate) -->
+<!-- BottomNavBar is suppressed for this transactional "Add" screen -->
+<!-- Signature FAB (The Compass) -->
+<!-- Only visible on Home/Explore, suppressed here per mandate -->
+<!-- Spacing for bottom -->
+<div class="h-20"></div>
+</body></html>

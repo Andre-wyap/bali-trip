@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Voyager | My Wishlist</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface": "#f7f5ff",
+              "error-container": "#fb5151",
+              "on-secondary-fixed": "#004748",
+              "on-tertiary-fixed-variant": "#6b1f00",
+              "error": "#b31b25",
+              "surface-container-lowest": "#ffffff",
+              "on-error-container": "#570008",
+              "on-error": "#ffefee",
+              "inverse-primary": "#4b8eff",
+              "outline": "#6c759e",
+              "on-primary-fixed-variant": "#002a61",
+              "secondary-dim": "#00595b",
+              "surface-bright": "#f7f5ff",
+              "on-primary": "#f0f2ff",
+              "tertiary-fixed": "#ff946e",
+              "surface-dim": "#cad2ff",
+              "tertiary-container": "#ff946e",
+              "surface-variant": "#d5dbff",
+              "secondary-container": "#5af8fb",
+              "tertiary-dim": "#902e02",
+              "tertiary-fixed-dim": "#fe7e4f",
+              "inverse-surface": "#020a2f",
+              "on-secondary-container": "#005b5d",
+              "on-secondary-fixed-variant": "#006668",
+              "surface-tint": "#0058bb",
+              "secondary-fixed-dim": "#46eaed",
+              "on-surface": "#232c51",
+              "on-background": "#232c51",
+              "on-tertiary-fixed": "#320a00",
+              "primary-container": "#6c9fff",
+              "primary": "#0058bb",
+              "surface-container-high": "#dde1ff",
+              "primary-fixed-dim": "#5191ff",
+              "inverse-on-surface": "#929bc6",
+              "outline-variant": "#a2abd7",
+              "surface-container": "#e4e7ff",
+              "surface-container-highest": "#d5dbff",
+              "tertiary": "#a03a0f",
+              "on-secondary": "#befeff",
+              "on-tertiary-container": "#5c1a00",
+              "on-primary-fixed": "#000000",
+              "on-tertiary": "#ffefeb",
+              "primary-dim": "#004ca4",
+              "background": "#f7f5ff",
+              "surface-container-low": "#efefff",
+              "secondary-fixed": "#5af8fb",
+              "primary-fixed": "#6c9fff",
+              "on-surface-variant": "#515981",
+              "on-primary-container": "#00214f",
+              "error-dim": "#9f0519",
+              "secondary": "#006668"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Be Vietnam Pro"],
+              "label": ["Be Vietnam Pro"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .filled-icon {
+        font-variation-settings: 'FILL' 1;
+      }
+      body {
+        font-family: 'Be Vietnam Pro', sans-serif;
+        background-color: #f7f5ff;
+        color: #232c51;
+      }
+      .headline-font {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md shadow-sm flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="User profile avatar portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBBL5QxbwAPZ5iRZh2YPQIVlpCTno-2uGvjtN5NID8Sqdf-R5PEjuqso4K93BFfM8vR02LzQtZoUcC5i9htZoh2kJHenlGxU-BCehmnwu87h749NEzhDA6h-ykJcedNq0WZ111_EJh-f2pquOepZhC6FjBQxK4zmDAj3AoBKnGL8EbXrbnojo7VMjDuaC2dUx6ElnDS5CezDXKKQb7xvT-bZgwaqozx8wRwFFD6PoPUvQKAZv4ARCT53BCtBk-jgetuCLGj_RQLA"/>
+</div>
+<span class="text-xl font-bold tracking-tight text-blue-800 headline-font">Voyager</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-500 font-medium hover:text-blue-600 transition-colors" href="#">Itinerary</a>
+<a class="text-blue-700 font-bold" href="#">Wishlist</a>
+<a class="text-slate-500 font-medium hover:text-blue-600 transition-colors" href="#">Expenses</a>
+<a class="text-slate-500 font-medium hover:text-blue-600 transition-colors" href="#">Flights</a>
+</div>
+<button class="material-symbols-outlined text-on-surface-variant p-2 hover:bg-surface-container rounded-full transition-colors">explore</button>
+</header>
+<main class="pt-24 px-6 max-w-7xl mx-auto">
+<!-- Header & Category Chips -->
+<section class="mb-10">
+<h1 class="text-4xl md:text-5xl font-extrabold headline-font tracking-tight mb-6">Your saved <span class="text-primary">gems.</span></h1>
+<div class="flex gap-3 overflow-x-auto pb-4 no-scrollbar">
+<button class="px-6 py-2.5 rounded-full bg-secondary text-on-secondary font-semibold text-sm whitespace-nowrap shadow-sm active:scale-95 transition-transform">All Items</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-variant text-on-surface-variant font-medium text-sm whitespace-nowrap hover:bg-surface-container-high transition-colors">Restaurants</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-variant text-on-surface-variant font-medium text-sm whitespace-nowrap hover:bg-surface-container-high transition-colors">Activities</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-variant text-on-surface-variant font-medium text-sm whitespace-nowrap hover:bg-surface-container-high transition-colors">Nature</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-variant text-on-surface-variant font-medium text-sm whitespace-nowrap hover:bg-surface-container-high transition-colors">Stays</button>
+</div>
+</section>
+<!-- Asymmetric Bento-style Grid -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Featured Card - Large -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-3xl bg-surface-container-lowest shadow-[0_4px_24px_rgba(35,44,81,0.06)] aspect-[16/10] md:aspect-auto">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Tropical overwater bungalow in Maldives" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzMWPKVTyfi8-V77uJRbjaaW_Up9BDjTgFTBnBaRIqQUIYGYCUcQHs-WR0PWz7Ox5ibWD_5_9s9YDSeCKtE9BQXvNwX0yCIdFJFzv4D8LX1hwLMiFNkyiM8TTJSZ5xsRt49BlfAinc1S39P6ejbjbRMIL6gwEBxqHB7AmU4MSbmw9CQcHcme6HbwN12iAjMfFM-A1SQXaVhwH79z0t2815ebnqaep1Yg4UK0es-rGSft2DfpKuI0WFPbnncSP4pu7I8jtNp_mJJg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute top-6 right-6">
+<span class="bg-secondary-container/90 backdrop-blur-md text-on-secondary-container px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">Stay</span>
+</div>
+<div class="absolute bottom-0 left-0 p-8 text-white w-full">
+<div class="flex items-center gap-1 text-tertiary-fixed mb-2">
+<span class="material-symbols-outlined filled-icon text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold">4.9 (2.1k reviews)</span>
+</div>
+<h3 class="text-3xl font-bold headline-font mb-2">Velassaru Maldives</h3>
+<p class="text-blue-50/80 text-sm max-w-md line-clamp-2">Ultra-luxury overwater villas with private infinity pools and turquoise ocean views.</p>
+</div>
+<button class="absolute bottom-8 right-8 w-12 h-12 rounded-full bg-white/20 backdrop-blur-md text-white flex items-center justify-center hover:bg-white hover:text-primary transition-all duration-300">
+<span class="material-symbols-outlined filled-icon" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<!-- Side Card 1 -->
+<div class="md:col-span-4 bg-surface-container-lowest rounded-3xl p-4 shadow-[0_4px_24px_rgba(35,44,81,0.06)] flex flex-col gap-4">
+<div class="relative h-48 w-full rounded-2xl overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Sophisticated Italian restaurant interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDetxHM1sLmMtd_SJBLFShytQ4HKs6eWLRnoyJhfKBmHnqg70uzEMy7GMpe5_1rng28Grj4kcWXcher-ug7Mkcsh3xkxxfVYGtW8i-NR89lOfnQQ1wILR5oD78DwyQdTnh2lAkawv7t_yCf1mm3gfXEiWsf3oEOS6ZfLmch5UasF8B5Imtea13ncHRmWXUjwRU5SvltPRT4UDFPs9txic0N4U4DoesPyAvwpvJX8WP0IHIuJvCt8N_2OOaMuNBLCl-Mltr2E0KNgg"/>
+<span class="absolute top-3 right-3 bg-secondary-container/90 backdrop-blur-md text-on-secondary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Food</span>
+</div>
+<div>
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-bold headline-font text-lg">La Pergola, Rome</h4>
+<span class="material-symbols-outlined text-primary filled-icon" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<p class="text-on-surface-variant text-xs mb-3">Rooftop panoramic views with 3 Michelin stars.</p>
+<div class="flex items-center gap-3">
+<div class="flex -space-x-2">
+<div class="w-6 h-6 rounded-full border-2 border-white bg-slate-200"></div>
+<div class="w-6 h-6 rounded-full border-2 border-white bg-slate-300"></div>
+</div>
+<span class="text-[10px] text-on-surface-variant font-medium">8 friends also saved this</span>
+</div>
+</div>
+</div>
+<!-- Small Square Grid Items -->
+<div class="md:col-span-4 bg-surface-container-low rounded-3xl overflow-hidden shadow-[0_4px_24px_rgba(35,44,81,0.06)] flex flex-col group">
+<div class="h-40 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Dramatic waterfall in Iceland" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEEFj5Gmbg-MLV2OZ9E044Umj_P0agdy_YiHf9HQnRqvKJdMhE-f-nulNTqjKKJGrKKk1UaIVWq9_bhJZc-sHVAaIn5oWHK35htxy3ymy4seqdbugntyeLMxJ-nzklF44WytcJ4JXfvDeZMkPrIGZMhul3RBUilYKq8L8Jj9O6IfLhs20sJHk15i8vwLHerJc7rGkGzj81YqCLJlWzXI9EpCuipmAzfRt39v0CCfVbl96zF2N1ZSezfhxlQ0EMpr35tvh3wak9fA"/>
+</div>
+<div class="p-5">
+<div class="flex items-center justify-between mb-2">
+<span class="text-xs font-bold text-primary uppercase">Activity</span>
+<span class="text-xs font-bold text-on-surface-variant">$ Free</span>
+</div>
+<h4 class="font-bold headline-font text-base mb-1">Skógafoss Waterfall</h4>
+<p class="text-on-surface-variant text-xs">Epic 60m drop with frequent rainbows.</p>
+</div>
+</div>
+<div class="md:col-span-4 bg-surface-container-lowest rounded-3xl overflow-hidden shadow-[0_4px_24px_rgba(35,44,81,0.06)] flex flex-col group">
+<div class="h-40 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Ancient Japanese temple in Kyoto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD534lnZnBq1qmlBFzbZJ_QYUdoebcVjBXQ2gsITZOmOGiOiYr7DkcI9Qpy8cs2cQ70ylxwzaWXIpLOdfyHTd_YIMf0BnfB_HKPnv6-MybltbEPN4fNOKgCfCiP_Es9ktK9vJR50Lhoj3J4PBNZIAHdi4BEBFYJVXA3kUati_ZMZy9R-QfvoxA5ImTHE8E37iXdbkA2tV0KvzsU3bW3MaXeJi2GKa-hU0VL-Ei44FK_5o1ej3fWfk3UwhMsSnHC25IvzY-KD37tzQ"/>
+</div>
+<div class="p-5">
+<div class="flex items-center justify-between mb-2">
+<span class="text-xs font-bold text-primary uppercase">Activity</span>
+<span class="text-xs font-bold text-on-surface-variant">$$</span>
+</div>
+<h4 class="font-bold headline-font text-base mb-1">Kinkaku-ji Temple</h4>
+<p class="text-on-surface-variant text-xs">Kyoto's iconic Golden Pavilion and zen garden.</p>
+</div>
+</div>
+<!-- More grid items to show depth -->
+<div class="md:col-span-6 lg:col-span-3 bg-surface-container-lowest rounded-3xl p-3 shadow-sm">
+<img class="w-full h-40 object-cover rounded-2xl mb-3" data-alt="Classic Parisian cafe storefront" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9I6j21SUDAOjGA87FbZ3s0HaB0PGc7sWm7stOvgYVUUNVUqIVgpUlM5MK7gSH-4XaKNjIJrDG_7wPwxyHLEo3-o8sv6Agy-9fjnWHwVMuEF-wEJNeIoumYYhmAAwr9R6ACSQ2iEeSBpMQ_CLltvIsSphnWtUw4NO29jD0aP6Xla4RB2qpz4QlFWjqIscX7A2HgmryR48oG_kIu1-MN5FD9zw-nxrjqpbgtOH0I_hVLM-TV13h8wvid3lENkG5vqDcK5ISh-8HdQ"/>
+<h5 class="font-bold text-sm headline-font px-1">Café de Flore</h5>
+<p class="text-[11px] text-on-surface-variant px-1">Paris, FR • Literary History</p>
+</div>
+<div class="md:col-span-6 lg:col-span-3 bg-surface-container-lowest rounded-3xl p-3 shadow-sm">
+<img class="w-full h-40 object-cover rounded-2xl mb-3" data-alt="Night view of Santorini caldera" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_Ooi-6FWy2D1B8keBXWjYMkbHG3FYSIXXiNAtNq2ig7XJN4gzefeXBznNAnA-F3fA8DGe_BN69TfcpY4aMpYEQBc95-TR24AVU9zb6Bh2wiaEhGJPeRVZRBrGhBR0XTmDV99IJ9VQR6FQhFf8bcZM0dAzfddQ8DdcwNBGheP0YtcC0TnknGRQYx1eJmyKF7DrmgUE0xd2ujvja5_296wDnCtr3amPq4WJLEGnRQ0kp-tllXo2YoFoTC5kyKSZlzgWCXqRIgZyTw"/>
+<h5 class="font-bold text-sm headline-font px-1">Oia Sunset Point</h5>
+<p class="text-[11px] text-on-surface-variant px-1">Santorini, GR • Scenic</p>
+</div>
+<div class="md:col-span-6 lg:col-span-3 bg-surface-container-lowest rounded-3xl p-3 shadow-sm">
+<img class="w-full h-40 object-cover rounded-2xl mb-3" data-alt="Grand hotel lobby in London" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGmR18qm3CdEHxhZYq2-zbSMXw31GT9esjuDACi2c8_4rDEplQqP0u2w9tHeJqLtMQgwAANSFztPE4gSWvfWhlEzUuqx9-GlLhKUsHfs9q-3NRO9oWjg-6CCbtawaeAFsa6sMdS0d1rqVDInP7OfGMJrDkB9a_NLoaPv7Mv1dEpg5nmtluMSGa4IFocJdm2HodPeeueroJsrGWId9Nz70g_Tnnv5vT3li0hQ9QiASW0BD8_W1OAzsq3J5KWsGPdGi03xuanVv1zg"/>
+<h5 class="font-bold text-sm headline-font px-1">The Savoy</h5>
+<p class="text-[11px] text-on-surface-variant px-1">London, UK • Heritage Stay</p>
+</div>
+<div class="md:col-span-6 lg:col-span-3 bg-surface-container-lowest rounded-3xl p-3 shadow-sm">
+<img class="w-full h-40 object-cover rounded-2xl mb-3" data-alt="Lush rice terraces in Bali" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_i12ZoUJOLJBwGD-aTugjzZHe5p8M0u6Yi2kbPow6YHbbEL8S9vyv8kVX2C13CIEwC29jaWpLAlqdltCRKvvWPBOMgeTLHMU-t9y40SAH06DPo70F6k4Kv7c6Fpn66yn3nPr_DTNQmqEe0wvgV018CzysMJkw3Po5-fOB8Pn9hp7AIVPc5CcF-ZCx_uxKxpAmOGH2OxDNLtNcuc6AET182XRUAchAHaJYT1spfTKK5uoLrhJFR3qkbt8bRdDBobPbAE360JtC7Q"/>
+<h5 class="font-bold text-sm headline-font px-1">Tegallalang Rice</h5>
+<p class="text-[11px] text-on-surface-variant px-1">Ubud, ID • Nature</p>
+</div>
+</section>
+</main>
+<!-- Signature FAB -->
+<button class="fixed bottom-28 right-6 flex items-center gap-2 bg-primary text-on-primary px-6 py-4 rounded-xl shadow-2xl z-50 hover:scale-105 active:scale-95 transition-all group">
+<span class="material-symbols-outlined">add</span>
+<span class="font-bold text-sm">Add Item</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-white/80 backdrop-blur-xl shadow-[0_-4px_24px_rgba(35,44,81,0.06)] rounded-t-3xl flex justify-around items-center px-4 pb-6 pt-3 md:hidden">
+<a class="flex flex-col items-center justify-center text-slate-500 px-5 py-2 hover:text-blue-600 transition-colors" href="#">
+<span class="material-symbols-outlined mb-1">map</span>
+<span class="text-[10px] font-medium font-body uppercase tracking-wider">Itinerary</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-blue-100 text-blue-800 rounded-2xl px-5 py-2" href="#">
+<span class="material-symbols-outlined filled-icon mb-1" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="text-[10px] font-bold font-body uppercase tracking-wider">Wishlist</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 px-5 py-2 hover:text-blue-600 transition-colors" href="#">
+<span class="material-symbols-outlined mb-1">payments</span>
+<span class="text-[10px] font-medium font-body uppercase tracking-wider">Expenses</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 px-5 py-2 hover:text-blue-600 transition-colors" href="#">
+<span class="material-symbols-outlined mb-1">flight</span>
+<span class="text-[10px] font-medium font-body uppercase tracking-wider">Flights</span>
+</a>
+</nav>
+<!-- Navigation Drawer (Desktop Hidden Trigger or Secondary Flow) -->
+<div class="hidden lg:fixed lg:right-0 lg:top-0 lg:h-full lg:w-20 lg:flex lg:flex-col lg:items-center lg:py-10 lg:bg-surface-container-low lg:border-l lg:border-outline-variant/10">
+<div class="w-10 h-10 rounded-xl bg-primary text-white flex items-center justify-center mb-10 shadow-lg">
+<span class="material-symbols-outlined">travel_explore</span>
+</div>
+<div class="flex flex-col gap-8">
+<button class="material-symbols-outlined text-slate-400 hover:text-primary transition-colors">settings</button>
+<button class="material-symbols-outlined text-slate-400 hover:text-primary transition-colors">help_outline</button>
+<button class="material-symbols-outlined text-slate-400 hover:text-primary transition-colors">logout</button>
+</div>
+</div>
+</body></html>

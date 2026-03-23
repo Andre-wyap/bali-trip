@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface": "#f7f5ff",
+              "error-container": "#fb5151",
+              "on-secondary-fixed": "#004748",
+              "on-tertiary-fixed-variant": "#6b1f00",
+              "error": "#b31b25",
+              "surface-container-lowest": "#ffffff",
+              "on-error-container": "#570008",
+              "on-error": "#ffefee",
+              "inverse-primary": "#4b8eff",
+              "outline": "#6c759e",
+              "on-primary-fixed-variant": "#002a61",
+              "secondary-dim": "#00595b",
+              "surface-bright": "#f7f5ff",
+              "on-primary": "#f0f2ff",
+              "tertiary-fixed": "#ff946e",
+              "surface-dim": "#cad2ff",
+              "tertiary-container": "#ff946e",
+              "surface-variant": "#d5dbff",
+              "secondary-container": "#5af8fb",
+              "tertiary-dim": "#902e02",
+              "tertiary-fixed-dim": "#fe7e4f",
+              "inverse-surface": "#020a2f",
+              "on-secondary-container": "#005b5d",
+              "on-secondary-fixed-variant": "#006668",
+              "surface-tint": "#0058bb",
+              "secondary-fixed-dim": "#46eaed",
+              "on-surface": "#232c51",
+              "on-background": "#232c51",
+              "on-tertiary-fixed": "#320a00",
+              "primary-container": "#6c9fff",
+              "primary": "#0058bb",
+              "surface-container-high": "#dde1ff",
+              "primary-fixed-dim": "#5191ff",
+              "inverse-on-surface": "#929bc6",
+              "outline-variant": "#a2abd7",
+              "surface-container": "#e4e7ff",
+              "surface-container-highest": "#d5dbff",
+              "tertiary": "#a03a0f",
+              "on-secondary": "#befeff",
+              "on-tertiary-container": "#5c1a00",
+              "on-primary-fixed": "#000000",
+              "on-tertiary": "#ffefeb",
+              "primary-dim": "#004ca4",
+              "background": "#f7f5ff",
+              "surface-container-low": "#efefff",
+              "secondary-fixed": "#5af8fb",
+              "primary-fixed": "#6c9fff",
+              "on-surface-variant": "#515981",
+              "on-primary-container": "#00214f",
+              "error-dim": "#9f0519",
+              "secondary": "#006668"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Be Vietnam Pro"],
+              "label": ["Be Vietnam Pro"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "3xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- Top AppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md shadow-sm flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="User profile avatar of a smiling man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDzZlIcHhVp_L_CcSajroEv78SbZJFCnlGf5RgosLdJ-q1tVp0ETMcCmos1-qt7-nWA0NhHQxhNRC3MB2esB0YMyYjWewA3tXkMzxHrfysVnAh231AXYyR2GWy3dYWGt-htqG80zBtZ2P0XGXlkBsIgSQvyoH6-DUP4ZtgqRKxK7qF7NHwt73Rd_iVW1V1fKTf8UNXFREyi5TZstrCESHwy7HSBAntR-jj7e-WplhsOijcalLWMo2rhF_c6PAGQY_qNNItmbS0Ew"/>
+</div>
+<span class="text-xl font-bold tracking-tight text-blue-800 font-headline">Voyager</span>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-blue-700 font-bold font-headline" href="#">Itinerary</a>
+<a class="text-slate-500 hover:text-blue-600 transition-colors" href="#">Wishlist</a>
+<a class="text-slate-500 hover:text-blue-600 transition-colors" href="#">Expenses</a>
+<a class="text-slate-500 hover:text-blue-600 transition-colors" href="#">Flights</a>
+</nav>
+<button class="material-symbols-outlined p-2 text-on-surface-variant hover:bg-blue-50 rounded-full transition-colors" data-icon="explore">explore</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-5xl mx-auto">
+<!-- Editorial Header -->
+<section class="mb-10">
+<span class="text-primary font-bold tracking-widest text-xs uppercase mb-2 block">Current Trip</span>
+<h1 class="font-headline text-5xl font-extrabold text-on-surface mb-4 tracking-tight leading-tight">Vacation in <br/><span class="text-primary">Bali</span></h1>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<div class="flex items-center gap-1 bg-surface-container-low px-3 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-[18px]" data-icon="calendar_today">calendar_today</span>
+<span class="text-label-sm font-medium">11 April - 15 April</span>
+</div>
+<div class="flex items-center gap-1 bg-surface-container-low px-3 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-[18px]" data-icon="group">group</span>
+<span class="text-label-sm font-medium">5 Travelers</span>
+</div>
+</div>
+</section>
+<!-- Day Selector Horizontal Scroll -->
+<div class="flex gap-4 overflow-x-auto no-scrollbar mb-12 -mx-6 px-6">
+<button class="flex-shrink-0 w-16 h-20 rounded-2xl flex flex-col items-center justify-center bg-primary text-on-primary shadow-lg transition-transform active:scale-95">
+<span class="text-[10px] font-bold uppercase opacity-80">Mon</span>
+<span class="text-xl font-bold">12</span>
+</button>
+<button class="flex-shrink-0 w-16 h-20 rounded-2xl flex flex-col items-center justify-center bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="text-[10px] font-bold uppercase">Tue</span>
+<span class="text-xl font-bold">13</span>
+</button>
+<button class="flex-shrink-0 w-16 h-20 rounded-2xl flex flex-col items-center justify-center bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="text-[10px] font-bold uppercase">Wed</span>
+<span class="text-xl font-bold">14</span>
+</button>
+<button class="flex-shrink-0 w-16 h-20 rounded-2xl flex flex-col items-center justify-center bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="text-[10px] font-bold uppercase">Thu</span>
+<span class="text-xl font-bold">15</span>
+</button>
+<button class="flex-shrink-0 w-16 h-20 rounded-2xl flex flex-col items-center justify-center bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="text-[10px] font-bold uppercase">Fri</span>
+<span class="text-xl font-bold">16</span>
+</button>
+</div>
+<!-- Vertical Timeline -->
+<div class="relative">
+<!-- Timeline Line -->
+<div class="absolute left-4 top-4 bottom-4 w-px bg-outline-variant/30 ml-[2px]"></div>
+<div class="space-y-4">
+<!-- Activity 1: Flight -->
+<div class="relative pl-12">
+<div class="absolute left-0 top-1 w-9 h-9 rounded-full bg-secondary-container flex items-center justify-center z-10 text-on-secondary-container">
+<span class="material-symbols-outlined text-xl" data-icon="flight_land">flight_land</span>
+</div>
+<div class="mb-2">
+<span class="text-label-sm font-bold text-primary px-3 py-1 bg-primary-container/20 rounded-full">09:45 AM</span>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-3xl shadow-[0_4px_24px_rgba(35,44,81,0.04)] border border-transparent hover:border-outline-variant/10 transition-all flex flex-col md:flex-row gap-6">
+<div class="flex-1">
+<h3 class="font-headline text-xl font-bold text-on-surface mb-1">Arrive at JTR Santorini</h3>
+<p class="text-on-surface-variant text-sm mb-4">Flight OA 354 from Athens International. Terminal A, Gate 4.</p>
+<div class="flex gap-2">
+<span class="bg-surface-container text-on-surface-variant text-[10px] font-bold uppercase px-2 py-1 rounded-sm">Conf #GR821</span>
+<span class="bg-surface-container text-on-surface-variant text-[10px] font-bold uppercase px-2 py-1 rounded-sm">On Time</span>
+</div>
+</div>
+<div class="md:w-32 h-24 rounded-2xl overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Blue sky view from airplane window" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCg9w1CDOG-zZCLOX8uUkwDJcVluvRPExVY8HbyL1ZU9CCN5Q41dqiE83mfzDzsSdSyH0K-fHmcrabsk-XeQlXa6wHX2BPeo_veOoQfK4dKtzFeC5V5ZlqoZsn_BZOcdnktLNoS6xqW4htvu8tdh08z0Bb4pMTlz1RDTkFWT6Fh1o3JblLQ7yerrohwm8SJhkdeYqTAqEhCyXuObReubIP6B-_QqEVYGahicNcnGCAAu4R1hy8WvLKIF1X54Mh68Y71uA1hTZk9TA"/>
+</div>
+</div>
+</div>
+<!-- Transition 1 -->
+<div class="relative pl-12 py-2">
+<div class="flex items-center gap-2 text-on-surface-variant/60">
+<span class="material-symbols-outlined text-sm" data-icon="directions_car">directions_car</span>
+<span class="text-[11px] font-medium tracking-wide uppercase">8.2 km • 15 mins</span>
+<div class="flex-1 h-px border-t border-dashed border-outline-variant/30 ml-2"></div>
+</div>
+</div>
+<!-- Activity 2: Hotel -->
+<div class="relative pl-12">
+<div class="absolute left-0 top-1 w-9 h-9 rounded-full bg-primary flex items-center justify-center z-10 text-on-primary">
+<span class="material-symbols-outlined text-xl" data-icon="hotel">hotel</span>
+</div>
+<div class="mb-2">
+<span class="text-label-sm font-bold text-primary px-3 py-1 bg-primary-container/20 rounded-full">12:00 PM</span>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-3xl shadow-[0_4px_24px_rgba(35,44,81,0.04)] transition-all">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="font-headline text-xl font-bold text-on-surface mb-1">Check-in: Astra Suites</h3>
+<p class="text-on-surface-variant text-sm">Imerovigli, Santorini 847 00, Greece</p>
+</div>
+<span class="bg-secondary text-on-secondary px-3 py-1 rounded-full text-[10px] font-bold uppercase">Priority</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="h-40 rounded-2xl overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Infinity pool overlooking the caldera in Santorini" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXqwSyawrrUmXFbAmAyts6wrdLNJoXA8UQBoD-nLyAstTxozXBbh5uJazXiOZ4vdM0w2aLZ44WivWfU1GGEtGs-qEyG74C3kjoeYAWOUqxfSqJuvwI1HyvSKq0AqfVdbpoPaswyTWnEFB5S0r-Y_fCwCPi1Hw3Vlk5Oac_3NvxwnuYB37xlFwmW09asCGk2_BSeF6E8PiDVfW3Mcg-4UDg-kCMiZuixkMzQA4vJatW0DKh4cmjPaOkPEnuKSq8WsScw7lefDVAMw"/>
+</div>
+<div class="flex flex-col gap-2">
+<div class="bg-surface-container-low h-[48%] rounded-2xl p-4 flex flex-col justify-center">
+<span class="text-[10px] font-bold text-on-surface-variant uppercase">Room Type</span>
+<p class="font-medium text-sm">Deluxe Caldera Suite</p>
+</div>
+<div class="bg-surface-container-low h-[48%] rounded-2xl p-4 flex flex-col justify-center">
+<span class="text-[10px] font-bold text-on-surface-variant uppercase">Key Status</span>
+<p class="font-medium text-sm text-secondary">Ready for Pickup</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Transition 2 -->
+<div class="relative pl-12 py-2">
+<div class="flex items-center gap-2 text-on-surface-variant/60">
+<span class="material-symbols-outlined text-sm" data-icon="directions_walk">directions_walk</span>
+<span class="text-[11px] font-medium tracking-wide uppercase">1.2 km • 18 mins</span>
+<div class="flex-1 h-px border-t border-dashed border-outline-variant/30 ml-2"></div>
+</div>
+</div>
+<!-- Activity 3: Tour -->
+<div class="relative pl-12">
+<div class="absolute left-0 top-1 w-9 h-9 rounded-full bg-tertiary-container flex items-center justify-center z-10 text-on-tertiary-container">
+<span class="material-symbols-outlined text-xl" data-icon="sailing">sailing</span>
+</div>
+<div class="mb-2">
+<span class="text-label-sm font-bold text-primary px-3 py-1 bg-primary-container/20 rounded-full">04:30 PM</span>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-3xl shadow-[0_4px_24px_rgba(35,44,81,0.04)] flex flex-col md:flex-row gap-6">
+<div class="flex-1">
+<h3 class="font-headline text-xl font-bold text-on-surface mb-1">Sunset Catamaran Cruise</h3>
+<p class="text-on-surface-variant text-sm mb-4">Boarding at Ammoudi Bay. Includes dinner and local wine selection.</p>
+<div class="flex items-center gap-4">
+<div class="flex -space-x-2">
+<img class="w-8 h-8 rounded-full border-2 border-white object-cover" data-alt="Avatar of tour companion" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDo9virotoCGcSEeBt7GjMdz2QInEqfUpCg8RX0adKjXc6KCaUFelLS_2SO1-Dje3XOidJA_vhF3V06eA8MWzvCl21Zx4HfaPvnoK8fbxJO0IZiXjpv0h2LTTI0XjJQBUh00q0xmga79ENcfscw29iIPxVBmVBW2M0dYYgu6oSSkk2fzA-nUKcXUp2oyP3Dn4m7cWAYvukh1aZnWP64pLxCw_nKAoQ1lw0zoFGLBhiCsjt83Wz82F41dmABwer9HnvHXuE94XJVpw"/>
+<img class="w-8 h-8 rounded-full border-2 border-white object-cover" data-alt="Avatar of tour companion" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2WDE6AZeLEYAWalC-gAqZK7lnI61rdhjT8wmsom01vlhO8q1vhxXJNAruuASDaUvoZYwhqJntFbuikpgRNgb6cXwU8VSx4DvaZScGWq3lp6u_E6_Ne0KNOb56fg_foB5_LRv_m_C5h05NCGyRo21J5mjTrcuwOsZ3RhLEIQwVhJAJup6hW8jzy4HuSgaEjcY44JrBAcMHdiLWM-mB5bDsCIOo9SpDdgbuvs_J5CxBU4gbn62It1KLMovKGCKAmDwLIhgUdhLpQg"/>
+</div>
+<span class="text-xs text-on-surface-variant font-medium">+ You</span>
+</div>
+</div>
+<div class="md:w-32 h-24 rounded-2xl overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Catamaran sailing in blue water" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZQ1g1JrcW8C8HRijVSbOISPJen39m-F7ANErA2AIBEoTSm6fVSRdcKDx_zxnrPTVOiCrbxAOnnDAneW-9QSw8RzYqp924b8ar4DNvuNfzJgxvf60HP1xY7_hxXpO52RGYI7Ye-PSl5Zzib4lhNnKhCyB0cMeZrlQLP4ylKQe4E-X9-pmOjmyxzTjgQFiCwi1qRhjO-vhtfVyW5luDxriczZBEBcN3X5FzmYpKx_Ld5MWSKFMcxurG7c4QY28tLwg5JBgHqEHAKQ"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-28 right-6 w-16 h-16 bg-primary text-on-primary rounded-2xl shadow-xl flex items-center justify-center z-50 hover:scale-105 active:scale-95 transition-all duration-300">
+<span class="material-symbols-outlined text-3xl" data-icon="add">add</span>
+</button>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 backdrop-blur-xl z-50 rounded-t-3xl shadow-[0_-4px_24px_rgba(35,44,81,0.06)] font-label text-label-sm">
+<a class="flex flex-col items-center justify-center bg-blue-100 text-blue-800 rounded-2xl px-5 py-2 scale-105 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+<span class="mt-1 font-medium">Itinerary</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-blue-600 px-5 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="mt-1 font-medium">Wishlist</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-blue-600 px-5 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="mt-1 font-medium">Expenses</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-blue-600 px-5 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="flight">flight</span>
+<span class="mt-1 font-medium">Flights</span>
+</a>
+</nav>
+</body></html>
